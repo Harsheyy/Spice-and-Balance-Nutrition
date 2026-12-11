@@ -2,6 +2,7 @@ export const BOOKING_URL =
   "https://secure.gethealthie.com/appointments/embed_appt?dietitian_id=7033304&provider_ids=%5B7033304%5D&appt_type_ids=%5B441210,441211,441212%5D";
 export const PHONE = "(704) 412-1930";
 export const PHONE_HREF = "tel:+17044121930";
+export const PHONE_E164 = "+17044121930";
 export const SITE_URL = "https://spiceandbalancenutrition.com";
 
 export const cities = [

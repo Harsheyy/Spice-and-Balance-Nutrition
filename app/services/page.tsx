@@ -4,7 +4,7 @@ import Image from "next/image";
 import { services } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Services",
+  title: "Dietitian Services in NC",
   description: "Personalized nutrition, weight management, plant-based, South Asian and cultural diets, diabetes and PCOS nutrition, virtually across North Carolina.",
   alternates: { canonical: "/services" },
 };

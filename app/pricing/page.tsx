@@ -3,7 +3,7 @@ import Link from "next/link";
 import { insurers } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Pricing & Insurance",
+  title: "Dietitian Pricing & Insurance",
   description: "Transparent pricing: $75 initial consultation, $35 follow-ups. Aetna, Blue Cross Blue Shield and UnitedHealthcare accepted.",
   alternates: { canonical: "/pricing" },
 };

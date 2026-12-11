@@ -4,7 +4,7 @@ import { BookingEmbed } from "@/components/BookingEmbed";
 import { PHONE, PHONE_HREF, insurers } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Book an Appointment",
+  title: "Book a Virtual Dietitian Visit",
   description: "Schedule a virtual nutrition visit with Ashka Shah, RD, LDN. $75 initial consultation, $35 follow-ups. Aetna, BCBS and UnitedHealthcare accepted.",
   alternates: { canonical: "/book" },
 };

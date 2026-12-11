@@ -4,7 +4,7 @@ import { ContactForm } from "@/components/ContactForm";
 import { PHONE, PHONE_HREF } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Contact",
+  title: "Contact a Dietitian in NC",
   description: "Send a note to Spice and Balance Nutrition or call (704) 412-1930. Ready to schedule? Book online.",
   alternates: { canonical: "/contact" },
 };
