@@ -37,7 +37,7 @@ export default function Home() {
         <div className="mx-auto grid max-w-6xl items-center gap-12 px-5 py-20 md:grid-cols-[0.8fr_1.2fr]">
           <div className="relative mx-auto aspect-[4/5] w-full max-w-sm">
             <div aria-hidden className="absolute inset-0 -translate-x-3 translate-y-3 rounded-[2rem] bg-turmeric/60" />
-            <Image src="/images/ashka.jpg" alt="Ashka Shah, registered dietitian, smiling behind a plate of kale and corn salad" fill sizes="(min-width:768px) 380px, 90vw" className="rounded-[2rem] object-cover" />
+            <Image src="/images/ashka-headshot.jpg" alt="Ashka Shah, registered dietitian, smiling outdoors in a blue dress" fill sizes="(min-width:768px) 380px, 90vw" className="rounded-[2rem] object-cover" />
           </div>
           <div>
             <p className="mb-3 text-sm font-semibold uppercase tracking-[.25em] text-paprika">Meet the dietitian</p>
